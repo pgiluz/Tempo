@@ -1,0 +1,851 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+
+  <title>TEMPO Bellagio — Private Gym by Appointment | Coming Soon 2027</title>
+
+  <!-- SEO -->
+  <meta name="description" content="TEMPO è una palestra privata a Bellagio (Lago di Como): accesso smart via app, sessioni da 60 minuti, max 2–3 persone. Iscriviti alla waitlist per sconti e apertura 2027." />
+  <meta name="keywords" content="palestra Bellagio, gym Bellagio, fitness Bellagio, palestra privata Bellagio, private gym Bellagio, allenamento Bellagio, workout Bellagio, Lake Como gym" />
+  <meta name="robots" content="index,follow" />
+  <link rel="canonical" href="https://www.tuodominio.it/" />
+
+  <!-- Social -->
+  <meta property="og:title" content="TEMPO Bellagio — Il tuo tempo. Il tuo spazio. (Coming Soon 2027)" />
+  <meta property="og:description" content="Private gym a Bellagio: 60 minuti, accesso smart, massimo 2–3 persone. Join the waitlist." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.tuodominio.it/" />
+  <meta property="og:image" content="https://www.tuodominio.it/og-tempo.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- Fonts (semplici, premium) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Schema.org -->
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"HealthClub",
+    "name":"TEMPO",
+    "description":"Palestra privata su prenotazione a Bellagio (Lake Como) con accesso smart via app. Sessioni da 60 minuti, max 2–3 persone. Apertura prevista 2027.",
+    "areaServed":"Bellagio (CO), Italia",
+    "address":{
+      "@type":"PostalAddress",
+      "addressLocality":"Bellagio",
+      "addressRegion":"CO",
+      "addressCountry":"IT"
+    },
+    "url":"https://www.tuodominio.it/"
+  }
+  </script>
+
+  <!-- TODO: incolla qui GA4 / Pixel quando pronti -->
+
+  <style>
+    :root{
+      --bg:#07090C;
+      --panel:#0E1117;
+      --panel2: rgba(255,255,255,.06);
+      --text:#F2F2F0;
+      --muted: rgba(242,242,240,.70);
+      --line: rgba(242,242,240,.12);
+      --line2: rgba(242,242,240,.18);
+
+      /* TEMPO accents (quiet luxury) */
+      --mist:#9ADFE8;     /* lake mist */
+      --olive:#BBD7A6;    /* soft olive */
+      --brass:#C7B07A;    /* micro-premium */
+
+      --shadow: 0 24px 90px rgba(0,0,0,.62);
+      --radius: 18px;
+      --max: 1120px;
+    }
+
+    *{ box-sizing:border-box; }
+    html,body{ height:100%; }
+    body{
+      margin:0;
+      font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      color:var(--text);
+      background:
+        radial-gradient(1000px 520px at 10% 12%, rgba(154,223,232,.14), transparent 60%),
+        radial-gradient(900px 520px at 82% 18%, rgba(187,215,166,.10), transparent 60%),
+        radial-gradient(900px 520px at 50% 95%, rgba(255,255,255,.05), transparent 60%),
+        var(--bg);
+      overflow-x:hidden;
+    }
+
+    a{ color:inherit; text-decoration:none; }
+    .wrap{ max-width: var(--max); margin:0 auto; padding: 26px 18px 84px; }
+
+    /* Top bar */
+    header{
+      display:flex; align-items:center; justify-content:space-between;
+      gap:14px; flex-wrap:wrap;
+    }
+    .brand{
+      display:flex; align-items:center; gap:12px;
+    }
+    .mark{
+      width:38px; height:38px; border-radius: 14px;
+      background: linear-gradient(135deg, rgba(154,223,232,.95), rgba(187,215,166,.72));
+      box-shadow: 0 18px 42px rgba(154,223,232,.12);
+      display:grid; place-items:center;
+      position:relative;
+    }
+    /* Minimal hourglass mark */
+    .mark svg{ opacity:.92; }
+    .brand .meta{
+      display:flex; flex-direction:column; gap:2px;
+    }
+    .brand .place{
+      font-size:12.5px;
+      color: rgba(242,242,240,.74);
+      letter-spacing:.14em;
+      text-transform: uppercase;
+    }
+    .brand .name{
+      font-family: Sora, Inter, system-ui, sans-serif;
+      font-size: 18px;
+      font-weight: 700;
+      letter-spacing:-.4px;
+    }
+
+    .right{
+      display:flex; align-items:center; gap:10px; flex-wrap:wrap;
+    }
+    .pill{
+      border: 1px solid var(--line);
+      background: rgba(255,255,255,.03);
+      padding: 10px 12px;
+      border-radius: 999px;
+      color: var(--muted);
+      font-size: 13px;
+      display:flex; align-items:center; gap:8px;
+      backdrop-filter: blur(10px);
+    }
+    .dot{
+      width:8px; height:8px; border-radius:99px;
+      background: linear-gradient(135deg, var(--mist), var(--olive));
+      box-shadow: 0 0 0 5px rgba(154,223,232,.10);
+    }
+
+    /* Language switch */
+    .lang{
+      display:flex; align-items:center; gap:8px;
+      border: 1px solid var(--line);
+      background: rgba(255,255,255,.03);
+      border-radius: 999px;
+      padding: 6px;
+      backdrop-filter: blur(10px);
+    }
+    .lang button{
+      appearance:none;
+      border:0;
+      padding: 8px 10px;
+      border-radius: 999px;
+      background: transparent;
+      color: rgba(242,242,240,.72);
+      cursor:pointer;
+      font-weight: 600;
+      font-size: 12px;
+      letter-spacing:.08em;
+      text-transform: uppercase;
+    }
+    .lang button.active{
+      background: linear-gradient(135deg, rgba(154,223,232,.18), rgba(199,176,122,.12));
+      color: var(--text);
+      box-shadow: 0 8px 24px rgba(0,0,0,.25);
+      border: 1px solid rgba(242,242,240,.10);
+    }
+
+    /* Grid blocks */
+    .hero{
+      margin-top: 20px;
+      display:grid;
+      grid-template-columns: 1.15fr .85fr;
+      gap: 18px;
+      align-items:stretch;
+    }
+    @media (max-width: 920px){
+      .hero{ grid-template-columns: 1fr; }
+    }
+
+    .card{
+      border: 1px solid var(--line);
+      background: linear-gradient(180deg, rgba(255,255,255,.05), rgba(255,255,255,.02));
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      overflow:hidden;
+      position:relative;
+      backdrop-filter: blur(12px);
+    }
+    .card-inner{ padding: 28px; }
+
+    .kicker{
+      font-size: 12px;
+      color: rgba(242,242,240,.66);
+      letter-spacing: .18em;
+      text-transform: uppercase;
+      display:flex; align-items:center; gap:10px;
+    }
+    .kline{
+      height:1px; width:38px;
+      background: linear-gradient(90deg, rgba(154,223,232,.9), transparent);
+      opacity:.9;
+    }
+
+    h1{
+      font-family: Sora, Inter, system-ui, sans-serif;
+      margin: 14px 0 10px;
+      font-size: clamp(32px, 4vw, 52px);
+      line-height: 1.04;
+      letter-spacing: -1.2px;
+    }
+    .subtitle{
+      color: var(--muted);
+      font-size: 16px;
+      line-height: 1.6;
+      max-width: 60ch;
+      margin: 0 0 18px;
+    }
+
+    .badges{
+      display:flex; flex-wrap:wrap; gap:10px;
+      margin: 18px 0 0;
+    }
+    .badge{
+      padding: 10px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--line);
+      background: rgba(255,255,255,.03);
+      color: rgba(242,242,240,.78);
+      font-size: 13px;
+      display:flex; align-items:center; gap:8px;
+    }
+    .badge svg{ opacity:.86; }
+
+    /* Visual */
+    .visual{
+      min-height: 370px;
+      background:
+        radial-gradient(780px 420px at 36% 28%, rgba(154,223,232,.14), transparent 60%),
+        radial-gradient(660px 420px at 76% 70%, rgba(187,215,166,.10), transparent 60%),
+        linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.02));
+      position:relative;
+    }
+    .visual:before{
+      content:"";
+      position:absolute; inset:-2px;
+      background:
+        radial-gradient(560px 420px at 28% 28%, rgba(154,223,232,.18), transparent 55%),
+        radial-gradient(520px 420px at 78% 72%, rgba(199,176,122,.10), transparent 55%);
+      filter: blur(18px);
+      opacity:.55;
+      pointer-events:none;
+    }
+
+    .monogram{
+      position:absolute;
+      top: 18px; right: 18px;
+      font-family: Sora, Inter, system-ui, sans-serif;
+      font-size: 116px;
+      font-weight: 700;
+      letter-spacing: -4px;
+      color: rgba(242,242,240,.08);
+      user-select:none;
+    }
+
+    .glass{
+      position:absolute;
+      left: 22px; right: 22px; bottom: 22px;
+      border-radius: 18px;
+      border: 1px solid var(--line);
+      background: rgba(7,9,12,.55);
+      backdrop-filter: blur(14px);
+      padding: 16px 16px;
+    }
+    .glass h3{
+      margin:0 0 6px;
+      font-family: Sora, Inter, system-ui, sans-serif;
+      font-size: 16px;
+      letter-spacing: -.2px;
+    }
+    .glass p{ margin:0; color:var(--muted); font-size: 13px; line-height: 1.45; }
+
+    /* Waitlist section */
+    .waitlist{
+      margin-top: 16px;
+      display:grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+    }
+    @media (max-width: 920px){
+      .waitlist{ grid-template-columns: 1fr; }
+    }
+
+    form{ display:grid; gap:12px; margin-top: 10px; }
+    .row{ display:grid; grid-template-columns: 1fr; gap: 10px; }
+
+    .field{ display:flex; flex-direction:column; gap:8px; }
+    label{ font-size: 13px; color: rgba(242,242,240,.78); }
+
+    input[type="email"], select{
+      padding: 14px 14px;
+      border-radius: 14px;
+      border: 1px solid var(--line);
+      background: rgba(255,255,255,.03);
+      color: var(--text);
+      outline:none;
+    }
+    input[type="email"]:focus, select:focus{
+      border-color: rgba(154,223,232,.55);
+      box-shadow: 0 0 0 4px rgba(154,223,232,.10);
+    }
+    select{ cursor:pointer; }
+    option{ color:#0B0E13; }
+
+    .consent{
+      display:flex; gap:10px; align-items:flex-start;
+      padding: 12px 12px;
+      border-radius: 14px;
+      border: 1px solid var(--line);
+      background: rgba(255,255,255,.03);
+      color: rgba(242,242,240,.68);
+      font-size: 12.5px;
+      line-height: 1.35;
+    }
+    .consent input{ margin-top: 2px; }
+
+    .cta{
+      display:flex; gap:10px; align-items:center; flex-wrap:wrap;
+      margin-top: 8px;
+    }
+    button.ctaBtn{
+      padding: 14px 16px;
+      border-radius: 14px;
+      border: 1px solid rgba(154,223,232,.32);
+      background: linear-gradient(135deg, rgba(154,223,232,.18), rgba(199,176,122,.10));
+      color: var(--text);
+      font-weight: 700;
+      cursor:pointer;
+      transition: transform .08s ease, border-color .2s ease, background .2s ease;
+    }
+    button.ctaBtn:hover{ transform: translateY(-1px); border-color: rgba(154,223,232,.55); }
+    button.ctaBtn:disabled{ opacity:.55; cursor:not-allowed; transform:none; }
+    .mini{ font-size: 12.5px; color: rgba(242,242,240,.62); }
+
+    .grid3{
+      margin-top: 18px;
+      display:grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+    }
+    @media (max-width: 920px){
+      .grid3{ grid-template-columns: 1fr; }
+    }
+    .small{
+      padding: 16px;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      background: rgba(255,255,255,.03);
+    }
+    .small strong{ display:block; margin-bottom: 6px; font-family: Sora, Inter, system-ui, sans-serif; font-weight:600; }
+    .small p{ margin:0; color: rgba(242,242,240,.66); font-size: 13px; line-height:1.45; }
+
+    .note{
+      margin-top:14px;
+      padding:14px;
+      border:1px dashed rgba(242,242,240,.18);
+      border-radius:16px;
+      color: rgba(242,242,240,.64);
+      font-size:13px;
+      line-height:1.45;
+    }
+    .note strong{ color: rgba(242,242,240,.82); }
+
+    footer{
+      margin-top: 26px;
+      color: rgba(242,242,240,.52);
+      font-size: 12px;
+      display:flex;
+      justify-content:space-between;
+      gap:12px;
+      flex-wrap:wrap;
+    }
+    .links{ display:flex; gap:12px; flex-wrap:wrap; }
+    .links a{ color: rgba(242,242,240,.62); text-decoration: underline; text-decoration-color: rgba(242,242,240,.22); }
+
+    /* Hide/show language blocks */
+    [data-lang]{ display:none; }
+    [data-lang].show{ display:block; }
+  </style>
+</head>
+
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand" aria-label="TEMPO brand">
+        <div class="mark" aria-hidden="true">
+          <!-- hourglass icon -->
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+            <path d="M7 3h10M7 21h10" stroke="rgba(7,9,12,.9)" stroke-width="2" stroke-linecap="round"/>
+            <path d="M8 4c0 4 4 5 4 8s-4 4-4 8M16 4c0 4-4 5-4 8s4 4 4 8" stroke="rgba(7,9,12,.9)" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="meta">
+          <div class="place">Bellagio · Lago di Como</div>
+          <div class="name">TEMPO</div>
+        </div>
+      </div>
+
+      <div class="right">
+        <div class="lang" aria-label="Language switch">
+          <button id="btnIT" class="active" type="button" onclick="setLang('it')">IT</button>
+          <button id="btnEN" type="button" onclick="setLang('en')">EN</button>
+        </div>
+        <div class="pill">
+          <span class="dot" aria-hidden="true"></span>
+          <span><strong>Coming Soon</strong> — <strong>2027</strong></span>
+        </div>
+      </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" aria-label="Hero">
+      <div class="card">
+        <div class="card-inner">
+          <!-- IT -->
+          <div data-lang="it" class="show">
+            <div class="kicker"><span class="kline"></span> palestra privata su prenotazione</div>
+            <h1>Il tuo tempo.<br/>Il tuo spazio.</h1>
+            <p class="subtitle">
+              <strong>TEMPO</strong> è una <strong>palestra privata a Bellagio</strong> con accesso smart via app:
+              sessioni da <strong>60 minuti</strong>, spazio essenziale e curato, massimo <strong>2–3 persone</strong>.
+              Zero folla. Zero attese.
+            </p>
+
+            <div class="badges" aria-label="Key points IT">
+              <div class="badge">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M7 12l3 3 7-7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Prenotazione a slot
+              </div>
+              <div class="badge">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M12 3v6l4 2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                60 minuti esatti
+              </div>
+              <div class="badge">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M12 11c2.2 0 4-1.8 4-4S14.2 3 12 3 8 4.8 8 7s1.8 4 4 4Zm7 10v-1c0-2.2-4.7-4-7-4s-7 1.8-7 4v1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                Max 2–3 persone
+              </div>
+              <div class="badge">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M12 17l-5 3 1-5-4-4 5-1 3-5 3 5 5 1-4 4 1 5-5-3Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+                Sconti early supporters
+              </div>
+            </div>
+          </div>
+
+          <!-- EN -->
+          <div data-lang="en">
+            <div class="kicker"><span class="kline"></span> private gym by appointment</div>
+            <h1>Your time.<br/>Your space.</h1>
+            <p class="subtitle">
+              <strong>TEMPO</strong> is a <strong>private gym in Bellagio</strong> with smart app access:
+              <strong>60-minute sessions</strong>, a minimal premium space, maximum <strong>2–3 people</strong>.
+              No crowds. No waiting.
+            </p>
+
+            <div class="badges" aria-label="Key points EN">
+              <div class="badge">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M7 12l3 3 7-7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Book by the hour
+              </div>
+              <div class="badge">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M12 3v6l4 2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                60 minutes
+              </div>
+              <div class="badge">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M12 11c2.2 0 4-1.8 4-4S14.2 3 12 3 8 4.8 8 7s1.8 4 4 4Zm7 10v-1c0-2.2-4.7-4-7-4s-7 1.8-7 4v1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                Max 2–3 people
+              </div>
+              <div class="badge">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M12 17l-5 3 1-5-4-4 5-1 3-5 3 5 5 1-4 4 1 5-5-3Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+                Early supporter perks
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- VISUAL -->
+      <div class="card visual" aria-label="Visual">
+        <div class="monogram" aria-hidden="true">T</div>
+
+        <div class="glass">
+          <!-- IT -->
+          <div data-lang="it" class="show">
+            <h3>TEMPO — Bellagio</h3>
+            <p>Prenoti. Entri. Ti alleni. Esci. Un’ora solo tua.</p>
+          </div>
+          <!-- EN -->
+          <div data-lang="en">
+            <h3>TEMPO — Bellagio</h3>
+            <p>Book. Enter. Train. Leave. One hour, fully yours.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WAITLIST -->
+    <section class="waitlist" aria-label="Waitlist">
+      <div class="card">
+        <div class="card-inner">
+          <!-- IT -->
+          <div data-lang="it" class="show">
+            <div class="kicker"><span class="kline"></span> lista prioritaria</div>
+            <h2 style="margin:10px 0 8px; letter-spacing:-.6px; font-family:Sora, Inter, system-ui, sans-serif;">Vuoi essere tra i primi?</h2>
+            <p class="subtitle" style="margin-bottom:0;">
+              Iscriviti alla <strong>waitlist</strong>: ti avvisiamo all’apertura e ti riserviamo
+              <strong>condizioni dedicate</strong> per chi si iscrive ora.
+            </p>
+          </div>
+
+          <!-- EN -->
+          <div data-lang="en">
+            <div class="kicker"><span class="kline"></span> priority list</div>
+            <h2 style="margin:10px 0 8px; letter-spacing:-.6px; font-family:Sora, Inter, system-ui, sans-serif;">Want early access?</h2>
+            <p class="subtitle" style="margin-bottom:0;">
+              Join the <strong>waitlist</strong>: we’ll notify you when we open and reserve
+              <strong>special launch perks</strong> for early supporters.
+            </p>
+          </div>
+
+          <!--
+            EMAIL CAPTURE:
+            - Inserisci un endpoint (Formspree/Getform/Basin) in JS: FORM_ENDPOINT
+            - Oppure integra Mailchimp/Brevo con embed (se vuoi te lo preparo)
+          -->
+          <form id="waitlistForm" action="" method="POST" novalidate>
+            <div class="row">
+              <div class="field">
+                <label for="email">
+                  <span data-lang="it" class="show">Email</span>
+                  <span data-lang="en">Email</span>
+                </label>
+                <input id="email" name="email" type="email" placeholder="name@example.com" required />
+              </div>
+
+              <div class="field">
+                <label for="audience">
+                  <span data-lang="it" class="show">Sei…</span>
+                  <span data-lang="en">You are…</span>
+                </label>
+                <select id="audience" name="audience">
+                  <option value="">
+                    <span data-lang="it" class="show">Seleziona</span>
+                    <span data-lang="en">Select</span>
+                  </option>
+                  <option value="local">Local resident</option>
+                  <option value="visitor">Visitor / Tourist</option>
+                  <option value="second-home">Second home</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="consent">
+              <input id="consent" name="consent" type="checkbox" required />
+              <div>
+                <span data-lang="it" class="show">
+                  <strong style="color:rgba(242,242,240,.82); font-weight:600;">Consenso privacy</strong><br/>
+                  Acconsento a essere contattato via email per aggiornamenti e offerte early. (Disiscrizione sempre possibile.)
+                </span>
+                <span data-lang="en">
+                  <strong style="color:rgba(242,242,240,.82); font-weight:600;">Privacy consent</strong><br/>
+                  I agree to receive emails about updates and early offers. (Unsubscribe anytime.)
+                </span>
+              </div>
+            </div>
+
+            <div class="cta">
+              <button id="submitBtn" class="ctaBtn" type="submit">
+                <span data-lang="it" class="show">Iscrivimi alla waitlist</span>
+                <span data-lang="en">Join the waitlist</span>
+              </button>
+
+              <span class="mini" id="formHint">
+                <span data-lang="it" class="show">Niente spam. Solo update utili.</span>
+                <span data-lang="en">No spam. Just useful updates.</span>
+              </span>
+            </div>
+
+            <div class="mini" id="formMsg" role="status" aria-live="polite" style="margin-top:6px;"></div>
+          </form>
+        </div>
+      </div>
+
+      <!-- INFO -->
+      <div class="card">
+        <div class="card-inner">
+          <!-- IT -->
+          <div data-lang="it" class="show">
+            <div class="kicker"><span class="kline"></span> cosa stiamo costruendo</div>
+            <h2 style="margin:10px 0 8px; letter-spacing:-.6px; font-family:Sora, Inter, system-ui, sans-serif;">Palestra a Bellagio, ma diversa.</h2>
+            <p class="subtitle" style="margin-bottom:16px;">
+              Non una palestra affollata. Uno spazio <strong>privato, ordinato e silenzioso</strong>,
+              progettato per allenarti bene in poco tempo.
+            </p>
+          </div>
+
+          <!-- EN -->
+          <div data-lang="en">
+            <div class="kicker"><span class="kline"></span> what we're building</div>
+            <h2 style="margin:10px 0 8px; letter-spacing:-.6px; font-family:Sora, Inter, system-ui, sans-serif;">A different kind of gym in Bellagio.</h2>
+            <p class="subtitle" style="margin-bottom:16px;">
+              Not a crowded gym. A <strong>private, quiet and curated</strong> space
+              designed for focused training.
+            </p>
+          </div>
+
+          <div class="grid3" aria-label="Features">
+            <div class="small">
+              <strong>
+                <span data-lang="it" class="show">Accesso smart</span>
+                <span data-lang="en">Smart access</span>
+              </strong>
+              <p>
+                <span data-lang="it" class="show">Entrata via app / codice. Prenoti e hai lo spazio.</span>
+                <span data-lang="en">App/code entry. Book and the space is yours.</span>
+              </p>
+            </div>
+
+            <div class="small">
+              <strong>
+                <span data-lang="it" class="show">Essenziale</span>
+                <span data-lang="en">Minimal</span>
+              </strong>
+              <p>
+                <span data-lang="it" class="show">Attrezzatura selezionata. Qualità prima della quantità.</span>
+                <span data-lang="en">Curated equipment. Quality over quantity.</span>
+              </p>
+            </div>
+
+            <div class="small">
+              <strong>
+                <span data-lang="it" class="show">Silenzio</span>
+                <span data-lang="en">Quiet</span>
+              </strong>
+              <p>
+                <span data-lang="it" class="show">Max 2–3 persone per sessione. Niente confusione.</span>
+                <span data-lang="en">Max 2–3 people per session. No noise.</span>
+              </p>
+            </div>
+          </div>
+
+          <div class="note">
+            <strong>
+              <span data-lang="it" class="show">Nota:</span>
+              <span data-lang="en">Note:</span>
+            </strong>
+            <span data-lang="it" class="show">
+              Se sei arrivato qui cercando “palestra Bellagio” o “gym Bellagio”, ci stai aiutando a misurare la domanda reale.
+            </span>
+            <span data-lang="en">
+              If you found this page by searching “gym Bellagio”, you’re helping us measure real demand.
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div>© <span id="year"></span> TEMPO — Bellagio · Coming Soon 2027</div>
+      <div class="links">
+        <a href="#" onclick="openModal('privacy');return false;">Privacy</a>
+        <a href="#" onclick="openModal('cookies');return false;">Cookie</a>
+        <a href="#" onclick="openModal('contact');return false;">
+          <span data-lang="it" class="show">Contatti</span>
+          <span data-lang="en">Contact</span>
+        </a>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Modals -->
+  <dialog id="modal" style="border:1px solid rgba(242,242,240,.14); border-radius:16px; background:rgba(7,9,12,.92); color:rgba(242,242,240,.9); max-width:720px; width:calc(100% - 28px); box-shadow:0 24px 90px rgba(0,0,0,.65);">
+    <div style="padding:16px 16px 10px; display:flex; justify-content:space-between; align-items:center; gap:10px;">
+      <strong id="modalTitle" style="letter-spacing:-.3px; font-family:Sora, Inter, system-ui, sans-serif;">Info</strong>
+      <button class="ctaBtn" onclick="closeModal()" style="padding:10px 12px; border-radius:12px;">Close</button>
+    </div>
+    <div id="modalBody" style="padding:0 16px 16px; color:rgba(242,242,240,.75); font-size:13px; line-height:1.55;"></div>
+  </dialog>
+
+  <script>
+    // ====== CONFIG ======
+    // Incolla un endpoint per ricevere le email (scelta rapida: Formspree/Getform/Basin)
+    // Esempio Formspree: https://formspree.io/f/XXXX
+    const FORM_ENDPOINT = ""; // <-- incolla qui
+
+    // Tracking hook (collega qui GA4 / Pixel)
+    function track(eventName, data = {}) {
+      // GA4 esempio: if (window.gtag) gtag('event', eventName, data);
+      // Meta Pixel:  if (window.fbq) fbq('trackCustom', eventName, data);
+      console.log("[track]", eventName, data);
+    }
+
+    // ====== LANG SWITCH ======
+    let currentLang = localStorage.getItem("tempo_lang") || "it";
+
+    function setLang(lang){
+      currentLang = lang;
+      localStorage.setItem("tempo_lang", lang);
+
+      document.getElementById("btnIT").classList.toggle("active", lang === "it");
+      document.getElementById("btnEN").classList.toggle("active", lang === "en");
+
+      document.querySelectorAll("[data-lang]").forEach(el => {
+        el.classList.toggle("show", el.getAttribute("data-lang") === lang);
+      });
+
+      // update HTML lang
+      document.documentElement.lang = lang;
+
+      track("lang_switch", { lang });
+    }
+    window.setLang = setLang;
+
+    // init
+    setLang(currentLang);
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    // ====== FORM ======
+    const form = document.getElementById("waitlistForm");
+    const email = document.getElementById("email");
+    const consent = document.getElementById("consent");
+    const audience = document.getElementById("audience");
+    const msg = document.getElementById("formMsg");
+    const btn = document.getElementById("submitBtn");
+
+    if (FORM_ENDPOINT) form.action = FORM_ENDPOINT;
+
+    form.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      msg.textContent = "";
+      btn.disabled = true;
+
+      const em = (email.value || "").trim();
+      if (!em || !em.includes("@")) {
+        msg.textContent = currentLang === "it" ? "Inserisci una email valida." : "Please enter a valid email.";
+        btn.disabled = false;
+        return;
+      }
+      if (!consent.checked) {
+        msg.textContent = currentLang === "it" ? "Accetta il consenso privacy per iscriverti." : "Please accept the privacy consent.";
+        btn.disabled = false;
+        return;
+      }
+
+      const payload = {
+        email: em,
+        audience: (audience.value || ""),
+        lang: currentLang,
+        source: "tempo_landing",
+        ts: new Date().toISOString()
+      };
+
+      // local backup
+      try {
+        const list = JSON.parse(localStorage.getItem("tempo_waitlist") || "[]");
+        list.push(payload);
+        localStorage.setItem("tempo_waitlist", JSON.stringify(list));
+      } catch (err) {}
+
+      // send if endpoint set
+      if (FORM_ENDPOINT) {
+        try {
+          const res = await fetch(FORM_ENDPOINT, {
+            method: "POST",
+            headers: { "Content-Type": "application/json", "Accept": "application/json" },
+            body: JSON.stringify(payload)
+          });
+          if (!res.ok) throw new Error("HTTP " + res.status);
+        } catch (err) {
+          msg.textContent = currentLang === "it"
+            ? "Iscrizione salvata, ma invio non riuscito. Riprova più tardi."
+            : "Saved locally, but sending failed. Please try again later.";
+          btn.disabled = false;
+          track("waitlist_submit_failed", { reason: String(err) });
+          return;
+        }
+      }
+
+      msg.textContent = currentLang === "it"
+        ? "Perfetto! Sei dentro. Ti avviseremo per l’apertura e gli sconti early."
+        : "You’re in! We’ll notify you about the opening and early offers.";
+      form.reset();
+      btn.disabled = false;
+
+      track("waitlist_submit_success", {
+        lang: currentLang,
+        audience: payload.audience,
+        email_domain: em.split("@")[1] || ""
+      });
+    });
+
+    // ====== MODALS ======
+    const modal = document.getElementById("modal");
+    const modalTitle = document.getElementById("modalTitle");
+    const modalBody = document.getElementById("modalBody");
+
+    function openModal(key){
+      const isIT = currentLang === "it";
+
+      const content = {
+        privacy: {
+          title: isIT ? "Privacy" : "Privacy",
+          body: isIT
+            ? `
+              <p>Bozza breve. Per pubblicazione definitiva consigliata una privacy completa GDPR.</p>
+              <p><strong>Dati:</strong> email, tipo utente (residente/turista/seconda casa), lingua.</p>
+              <p><strong>Finalità:</strong> aggiornamenti sul progetto TEMPO e offerte early.</p>
+              <p><strong>Base giuridica:</strong> consenso.</p>
+              <p><strong>Conservazione:</strong> fino a disiscrizione (consigliato max 24 mesi).</p>
+            `
+            : `
+              <p>Short draft. For a final public launch, use a full GDPR-compliant privacy policy.</p>
+              <p><strong>Data:</strong> email, audience type (local/visitor/second home), language.</p>
+              <p><strong>Purpose:</strong> TEMPO updates and early offers.</p>
+              <p><strong>Legal basis:</strong> consent.</p>
+              <p><strong>Retention:</strong> until unsubscribe (recommended max 24 months).</p>
+            `
+        },
+        cookies: {
+          title: isIT ? "Cookie" : "Cookies",
+          body: isIT
+            ? `<p>Se attivi Google Analytics / Pixel, ti servirà un banner cookie conforme (consenso).</p>`
+            : `<p>If you enable Google Analytics / Pixel, you’ll need a compliant cookie banner (consent).</p>`
+        },
+        contact: {
+          title: isIT ? "Contatti" : "Contact",
+          body: isIT
+            ? `<p>Inserisci qui i contatti reali.</p><p><strong>Email:</strong> info@tuodominio.it</p>`
+            : `<p>Add your real contact details here.</p><p><strong>Email:</strong> info@yourdomain.com</p>`
+        }
+      };
+
+      const m = content[key] || { title: "Info", body: "" };
+      modalTitle.textContent = m.title;
+      modalBody.innerHTML = m.body;
+      modal.showModal();
+      track("modal_open", { key, lang: currentLang });
+    }
+    function closeModal(){ modal.close(); }
+
+    window.openModal = openModal;
+    window.closeModal = closeModal;
+  </script>
+</body>
+</html>
